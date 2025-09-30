@@ -30,7 +30,7 @@ Jupyter Notebook / Google Colab
 
 >>Installation
 Clone this repository:
-git clone https://github.com/ysaiharshitha803/Email-Spam-Detector.git
+git clone https://github.com/saiharshitha803/Email-Spam-Detector.git
 cd Email-Spam-Detector
 
 >>>.>>>Results
